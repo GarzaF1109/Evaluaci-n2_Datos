@@ -1,0 +1,6 @@
+-- sql/seed_load.sql (instrucciones)
+-- 1) Asegúrate de haber generado data/processed/events_clean.csv
+-- 2) Ejecuta: python src/scripts/load_to_sqlite.py
+-- Esto:
+--   - ejecutará sql/schema.sql internamente y creará las tablas
+--   - cargará la tabla places y events desde el CSV

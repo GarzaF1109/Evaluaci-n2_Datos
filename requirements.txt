@@ -1,0 +1,8 @@
+pandas>=1.5
+numpy
+requests
+sqlalchemy
+ydata-profiling>=4.2    # (antes pandas-profiling)
+matplotlib
+pytest
+great_expectations
